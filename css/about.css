@@ -1,0 +1,51 @@
+/* About Us page styles */
+
+.panel {
+    background-color: #ffffff;
+    border: 3px solid #1f1f1f;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.panel p {
+    margin-bottom: 10px;
+}
+
+.team {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.member {
+    width: calc(33% - 10px);
+    background-color: #ffffff;
+    border: 3px solid #1f1f1f;
+    padding: 15px;
+    text-align: center;
+}
+
+.avatar {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 10px auto;
+    background-color: #c2410c;
+    color: #ffffff;
+    border: 3px solid #1f1f1f;
+    font-family: 'Bebas Neue', Impact, sans-serif;
+    font-size: 44px;
+    line-height: 74px;
+}
+
+.panel li {
+    margin-left: 20px;
+    margin-bottom: 8px;
+}
+
+@media (max-width: 800px) {
+
+    .member {
+        width: 100%;
+    }
+}
