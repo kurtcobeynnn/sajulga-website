@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Sprikitik Clothing Co.</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header id="siteHeader">
+        <a href="index.html" class="logo">Sprikitik Clothing Co.</a>
+        <button type="button" class="menu-button" onclick="toggleMenu()">Menu</button>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="lookbook.html">Lookbook</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="sizeguide.html">Size Guide and FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-title">
+            <h1>Contact</h1>
+            <p>Questions about sizes, orders or collabs? Send us a message or tap a link.</p>
+        </div>
+
+        <div class="contact-layout">
+            <div class="contact-form">
+                <h2>Send a message</h2>
+                <form name="contactForm" onsubmit="return checkContact()">
+                    <label for="fullName">Name</label>
+                    <input type="text" id="fullName" name="fullName">
+                    <span class="error" id="nameError">Please type in your name!</span>
+
+                    <label for="email">Email</label>
+                    <input type="text" id="email" name="email">
+                    <span class="error" id="emailError">Please type in a correct email address.</span>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message"></textarea>
+                    <span class="error" id="messageError">Your message should be at least 10 characters.</span>
+
+                    <br><br>
+                    <input type="submit" class="btn" value="Send Message">
+                </form>
+            </div>
+
+            <div class="contact-info">
+                <h2>Find us online</h2>
+                <p>One tap and you are chatting with us. Messenger is the fastest.</p>
+                <a href="https://m.me/sprikitik" class="btn">Messenger</a>
+                <a href="https://www.instagram.com/sprikitik" class="btn">Instagram @sprikitik</a>
+                <a href="https://www.facebook.com/sprikitik" class="btn">Facebook</a>
+                <p>Email: hello@sprikitik.com</p>
+                <p>Location: Manila, Philippines</p>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>Sprikitik Clothing Co. | Manila, Philippines</p>
+        <p>Email: hello@sprikitik.com | Instagram: @sprikitik</p>
+        <p>
+            <a href="https://www.instagram.com/sprikitik">Instagram</a>
+            <a href="https://www.facebook.com/sprikitik">Facebook</a>
+            <a href="https://m.me/sprikitik">Messenger</a>
+        </p>
+        <p class="credit">&copy; 2026 Sprikitik Clothing Co. Website by Joaqui Rian Sajulga</p>
+    </footer>
+
+    <a href="shop.html" class="sticky-shop">Shop Now</a>
+</body>
+</html>
