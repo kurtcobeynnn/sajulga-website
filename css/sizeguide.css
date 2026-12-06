@@ -1,0 +1,87 @@
+/* Size Guide and FAQ page styles */
+
+.table-box {
+    overflow-x: auto;
+    margin-bottom: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+th, td {
+    border: 2px solid #1f1f1f;
+    padding: 8px 10px;
+    text-align: left;
+    font-size: 14px;
+}
+
+th {
+    background-color: #1f1f1f;
+    color: #f4efe6;
+}
+
+.finder {
+    background-color: #ffffff;
+    border: 3px dashed #c2410c;
+    padding: 18px;
+    margin-bottom: 25px;
+}
+
+.finder input[type="number"] {
+    width: 160px;
+    margin-right: 10px;
+}
+
+.finder p {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.measure {
+    background-color: #ffffff;
+    border: 3px solid #1f1f1f;
+    padding: 20px;
+    margin: 25px 0;
+}
+
+.measure li {
+    margin-left: 20px;
+    margin-bottom: 8px;
+}
+
+/* FAQ */
+
+.faq h3 {
+    color: #c2410c;
+    margin: 20px 0 8px 0;
+}
+
+.question {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background-color: #ffffff;
+    border: 3px solid #1f1f1f;
+    padding: 12px 14px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.question:hover {
+    background-color: #1f1f1f;
+    color: #f4efe6;
+}
+
+.answer {
+    display: none;
+    background-color: #f4efe6;
+    border: 3px solid #1f1f1f;
+    border-top: 0;
+    padding: 12px 14px;
+    margin-bottom: 8px;
+}

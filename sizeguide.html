@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Size Guide and FAQ | Sprikitik Clothing Co.</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/sizeguide.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header id="siteHeader">
+        <a href="index.html" class="logo">Sprikitik Clothing Co.</a>
+        <button type="button" class="menu-button" onclick="toggleMenu()">Menu</button>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="lookbook.html">Lookbook</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="sizeguide.html">Size Guide and FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-title">
+            <h1>Size Guide and FAQ</h1>
+            <p>Get the right fit the first time and find quick answers about your order.</p>
+        </div>
+
+        <h2>Size chart (cm)</h2>
+
+        <h3>Tees</h3>
+        <div class="table-box">
+            <table>
+                <thead>
+                    <tr><th>Size</th><th>Body chest</th><th>Shirt length</th><th>Shoulder</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>XS</td><td>84 - 89</td><td>66</td><td>42</td></tr>
+                    <tr><td>S</td><td>90 - 95</td><td>68</td><td>44</td></tr>
+                    <tr><td>M</td><td>96 - 101</td><td>70</td><td>46</td></tr>
+                    <tr><td>L</td><td>102 - 107</td><td>72</td><td>48</td></tr>
+                    <tr><td>XL</td><td>108 - 113</td><td>74</td><td>50</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3>Hoodies</h3>
+        <div class="table-box">
+            <table>
+                <thead>
+                    <tr><th>Size</th><th>Body chest</th><th>Hoodie length</th><th>Sleeve length</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>XS</td><td>84 - 89</td><td>64</td><td>58</td></tr>
+                    <tr><td>S</td><td>90 - 95</td><td>66</td><td>60</td></tr>
+                    <tr><td>M</td><td>96 - 101</td><td>68</td><td>62</td></tr>
+                    <tr><td>L</td><td>102 - 107</td><td>70</td><td>64</td></tr>
+                    <tr><td>XL</td><td>108 - 113</td><td>72</td><td>66</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p>Caps are one size with an adjustable strap (fits head sizes 54 to 60 cm). Tote bags are one size, about 38 cm wide and 42 cm tall.</p>
+
+        <!-- Size finder -->
+        <h2 style="margin-top:25px">Find my size</h2>
+        <div class="finder">
+            <p>Type your chest size in centimeters and we will tell you which size to get.</p>
+            <form name="sizeForm">
+                <input type="number" name="chest" placeholder="Example: 98">
+                <input type="button" class="btn" value="Find My Size" onclick="findSize()">
+            </form>
+            <p id="sizeResult"></p>
+        </div>
+
+        <div class="measure">
+            <h2>How to measure</h2>
+            <ol>
+                <li>Chest: wrap a soft tape around the fullest part of your chest. Keep it level and not too tight.</li>
+                <li>Length: measure a shirt that already fits you, from the top of the shoulder to the bottom.</li>
+                <li>Shoulder: measure from one shoulder edge to the other across your back.</li>
+                <li>Between two sizes? Pick the bigger one for a relaxed street fit.</li>
+            </ol>
+        </div>
+
+        <!-- FAQ -->
+        <div class="faq">
+            <h2>FAQ</h2>
+            <h3>Shipping</h3>
+            <button type="button" class="question" onclick="showAnswer('answer1')">How long does shipping take?</button>
+            <div class="answer" id="answer1">Metro Manila orders arrive in 2 to 4 days. Provincial orders take 5 to 8 days.</div>
+            <button type="button" class="question" onclick="showAnswer('answer2')">How much is shipping?</button>
+            <div class="answer" id="answer2">Shipping is a flat 100 pesos. It is free when your subtotal is 2000 pesos or more.</div>
+            <h3>Returns</h3>
+            <button type="button" class="question" onclick="showAnswer('answer3')">Can I return or exchange my order?</button>
+            <div class="answer" id="answer3">Yes, within 7 days after you receive it. Items must be unworn, unwashed and have their tags. Message us on Messenger with your order number.</div>
+            <button type="button" class="question" onclick="showAnswer('answer4')">What if my item is damaged?</button>
+            <div class="answer" id="answer4">Tell us within 48 hours with a photo and we will replace it for free.</div>
+            <h3>Payment</h3>
+            <button type="button" class="question" onclick="showAnswer('answer5')">What payment methods do you accept?</button>
+            <div class="answer" id="answer5">GCash, Maya and cash on delivery. For GCash and Maya, send the exact total and keep a screenshot.</div>
+            <button type="button" class="question" onclick="showAnswer('answer6')">Is cash on delivery available everywhere?</button>
+            <div class="answer" id="answer6">COD is available in Metro Manila and nearby provinces. For far areas, please use GCash or Maya.</div>
+            <h3>Care</h3>
+            <button type="button" class="question" onclick="showAnswer('answer7')">How do I wash my clothes?</button>
+            <div class="answer" id="answer7">Turn them inside out, wash in cold water and hang dry in the shade.</div>
+            <button type="button" class="question" onclick="showAnswer('answer8')">Can I iron the prints?</button>
+            <div class="answer" id="answer8">Please do not iron directly on the print. Iron inside out on low heat.</div>
+        </div>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>Sprikitik Clothing Co. | Manila, Philippines</p>
+        <p>Email: hello@sprikitik.com | Instagram: @sprikitik</p>
+        <p>
+            <a href="https://www.instagram.com/sprikitik">Instagram</a>
+            <a href="https://www.facebook.com/sprikitik">Facebook</a>
+            <a href="https://m.me/sprikitik">Messenger</a>
+        </p>
+        <p class="credit">&copy; 2026 Sprikitik Clothing Co. Website by Joaqui Rian Sajulga</p>
+    </footer>
+
+    <a href="shop.html" class="sticky-shop">Shop Now</a>
+</body>
+</html>

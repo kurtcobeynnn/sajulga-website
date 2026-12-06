@@ -6,22 +6,23 @@
    White: #ffffff
 */
 
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
 body {
     font-family: 'Montserrat', sans-serif;
     background-color: #f4efe6;
-    color: 1f1f1f;
+    color: #1f1f1f;
     line-height: 1.5;
 }
 
 h1,h2,h3, .logo, .stickerright {
-    font-family: Impact, sans-serif;
+    font-family: 'Bebas Neue', Impact, sans-serif;
     font-weight: normal;
 }
 
@@ -31,45 +32,83 @@ h2 {
     text-decoration: underline;
 }
 
+h3 {
+    font-size: 26px;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Sidebar menu */
+
 header {
     position: fixed;
     top: 0;
     bottom: 0;
     left: 0;
-    width: 120px;
+    width: 150px;
     padding: 15px;
     border-right: 3px solid #1f1f1f;
     z-index: 10;
     background-color: rgb(9, 9, 9);
 }
 
-
-nav a {
-    display:block;
-    color: #f4efe6;
-    text-decoration: none;
-    font-weight: bold;
-    padding: 8px 0;
-    border-bottom: 1px solid #8A8479;
-}
-.stickerright {
-    position:absolute;
-    top: -15px;
-    left : 1580px;
-    z-index: 2;
-    border: 3px solid #1f1f1f;
-    padding: 5px 12px;
-    font-size: 25px;
-    background-color: #ffffff;
-    color: #1f1f1f;
-}
-
 .logo {
+    display: block;
     font-size: 30px;
     text-align: center;
     margin-bottom: 20px;
     color: #C2410C;
+    text-decoration: none;
 }
+
+nav a {
+    display: block;
+    color: #f4efe6;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 8px 0;
+    border-bottom: 1px solid #8A8479;
+}
+
+nav a:hover {
+    color: #c2410c;
+}
+
+.menu-button {
+    display: none;
+}
+
+/* Main content and footer */
+
+main {
+    margin-left: 150px;
+    padding: 20px;
+}
+
+footer {
+    margin: 30px 20px 20px 170px;
+    padding: 15px;
+    background-color: #ffffff;
+    border: 3px dashed #c2410c;
+    font-size: 12px;
+}
+
+footer a {
+    color: #c2410c;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.credit {
+    margin-top: 10px;
+    font-size: 10px;
+}
+
+/* Buttons */
+
 .btn {
     display: inline-block;
     background-color: #1f1f1f;
@@ -77,25 +116,152 @@ nav a {
     padding: 12px 30px;
     text-decoration: none;
     font-weight: bold;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
     border: 2px solid #1f1f1f;
-}
-.about {
-    padding: 40px 0 20px 0;
+    cursor: pointer;
 }
 
-.about img {
-    position: absolute;
-    bottom: 100px;
-    right: 20px;
-    width: 200px;
-    margin-left: 20px;
-    margin-bottom: 10px;
-    
+.btn:hover {
+    background-color: #c2410c;
+    border-color: #c2410c;
 }
-main {
-    margin-left: 150px;
-    padding: 20px;
+
+.sticky-shop {
+    display: none;
 }
+
+/* Page title banner (every page except home) */
+
+.page-title {
+    background-color: #1f1f1f;
+    color: #f4efe6;
+    border: 5px solid #1f1f1f;
+    padding: 30px;
+    margin-bottom: 25px;
+}
+
+.page-title h1 {
+    font-size: 64px;
+    line-height: 1;
+}
+
+/* Forms (contact and checkout) */
+
+label {
+    display: block;
+    font-weight: bold;
+    font-size: 13px;
+    margin-top: 12px;
+    margin-bottom: 4px;
+}
+
+input[type="text"], input[type="email"], input[type="number"], select, textarea {
+    width: 100%;
+    padding: 10px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    border: 2px solid #1f1f1f;
+    background-color: #ffffff;
+}
+
+textarea {
+    height: 130px;
+}
+
+.error {
+    display: none;
+    color: #b91c1c;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.message {
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+/* Phone and small screen layout */
+
+@media (max-width: 800px) {
+
+    body {
+        padding-bottom: 60px;
+    }
+
+    header {
+        position: static;
+        width: 100%;
+        border-right: 0;
+        border-bottom: 3px solid #1f1f1f;
+        padding: 10px 15px;
+    }
+
+    .logo {
+        text-align: left;
+        margin-bottom: 0;
+        font-size: 26px;
+    }
+
+    .menu-button {
+        display: block;
+        position: absolute;
+        top: 12px;
+        right: 15px;
+        background-color: #c2410c;
+        color: #ffffff;
+        border: 2px solid #f4efe6;
+        padding: 6px 12px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    nav {
+        display: none;
+        margin-top: 10px;
+    }
+
+    header.open nav {
+        display: block;
+    }
+
+    main {
+        margin-left: 0;
+        padding: 14px;
+    }
+
+    footer {
+        margin: 20px 14px 14px 14px;
+    }
+
+    h2 {
+        font-size: 36px;
+    }
+
+    .page-title h1 {
+        font-size: 44px;
+    }
+
+    .sticky-shop {
+        display: block;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background-color: #c2410c;
+        color: #ffffff;
+        text-align: center;
+        text-decoration: none;
+        padding: 12px;
+        font-family: 'Bebas Neue', Impact, sans-serif;
+        font-size: 26px;
+        border-top: 3px solid #1f1f1f;
+        z-index: 20;
+    }
+}
+
+/* Home page styles */
+
 .hero {
     position: relative;
     background-color: #c2410c;
@@ -103,8 +269,9 @@ main {
     border: 5px solid #1f1f1f;
     padding: 50px;
 }
+
 .hero h1 {
-    font-size: 80px;
+    font-size: 90px;
     margin-bottom: 25px;
     line-height: 1;
 }
@@ -113,25 +280,83 @@ main {
     margin-bottom: 25px;
 }
 
+.stickerright {
+    position: absolute;
+    top: -15px;
+    right: 20px;
+    z-index: 2;
+    border: 3px solid #1f1f1f;
+    padding: 5px 12px;
+    font-size: 25px;
+    background-color: #ffffff;
+    color: #1f1f1f;
+}
+
+
+/* About */
+
+.about {
+    padding: 40px 0 20px 0;
+}
+
 .about p {
     margin-bottom: 10px;
 }
 
-footer {
-    margin: 30px 20px 20px 180px;
-    padding: 15px;
-    background-color: #ffffff;
-    border: 3px dashed #c2410c;
-    font-size: 12px;
-}
-.credit {
-    margin-top: 10px;
-    font-size: 10px;
+.about img {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 100px;
 }
 
+/* Why shop with us */
+
 .highlights {
-    justify-content: space-between;
     margin-bottom: 20px;
     border: 6px dashed #1f1f1f;
     padding: 20px;
+}
+
+.highlights div {
+    margin-bottom: 10px;
+}
+
+.highlights a {
+    color: #1f1f1f;
+    text-decoration: none;
+}
+
+
+
+@media (max-width: 800px) {
+
+    .hero {
+        padding: 28px 20px;
+    }
+
+    .hero h1 {
+        font-size: 44px;
+    }
+
+    .featured-item {
+        width: calc(50% - 10px);
+    }
+
+    .countdown div {
+        width: 70px;
+    }
+
+    .countdown span {
+        font-size: 36px;
+    }
+
+    .about img {
+        display: none;
+    }
+
+    .newsletter input[type="text"] {
+        width: 100%;
+        margin-bottom: 10px;
+    }
 }
