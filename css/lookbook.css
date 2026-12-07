@@ -1,0 +1,50 @@
+/* Lookbook page styles */
+
+.viewer {
+    background-color: #ffffff;
+    border: 3px solid #1f1f1f;
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.viewer img {
+    display: block;
+    max-width: 100%;
+    max-height: 500px;
+    margin: 0 auto;
+    object-fit: contain;
+    border: 3px solid #1f1f1f;
+}
+
+.viewer p {
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.gallery img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 2 / 1;
+    object-fit: cover;
+    border: 3px solid #1f1f1f;
+    cursor: pointer;
+}
+
+.gallery img:hover {
+    border-color: #c2410c;
+}
+
+@media (max-width: 800px) {
+
+    .gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}

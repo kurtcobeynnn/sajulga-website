@@ -1,0 +1,148 @@
+/* Shop page styles */
+
+.filters {
+    background-color: #ffffff;
+    border: 3px solid #1f1f1f;
+    padding: 12px;
+    margin-bottom: 15px;
+}
+
+.filters select {
+    width: 200px;
+    margin-right: 15px;
+}
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.product-card {
+    width: calc(25% - 15px);
+    background-color: #ffffff;
+    border: 3px solid #1f1f1f;
+    padding: 10px;
+}
+
+.product-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    background-color: #f4efe6;
+}
+
+.product-card h3 {
+    margin-top: 8px;
+}
+
+.category {
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #8A8479;
+}
+
+.price {
+    font-family: 'Bebas Neue', Impact, sans-serif;
+    font-size: 30px;
+    color: #c2410c;
+}
+
+.product-card select {
+    margin-bottom: 8px;
+}
+
+.added {
+    margin: 12px 0;
+    font-weight: bold;
+    color: #c2410c;
+}
+
+/* Cart and checkout */
+
+.cart-section {
+    margin-top: 40px;
+    background-color: #ffffff;
+    border: 3px solid #1f1f1f;
+    padding: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+}
+
+th, td {
+    border: 2px solid #1f1f1f;
+    padding: 8px 10px;
+    text-align: left;
+    font-size: 14px;
+}
+
+th {
+    background-color: #1f1f1f;
+    color: #f4efe6;
+}
+
+.totals p {
+    margin-bottom: 4px;
+}
+
+.grand {
+    font-weight: bold;
+    font-size: 20px;
+    border-top: 3px solid #1f1f1f;
+    padding-top: 6px;
+}
+
+.checkout h3 {
+    margin-top: 25px;
+}
+
+.pay-option {
+    font-weight: normal;
+}
+
+.pay-option input {
+    margin-right: 6px;
+}
+
+.pay-info {
+    margin: 10px 0;
+    padding: 10px;
+    border: 2px dashed #c2410c;
+    background-color: #f4efe6;
+    font-size: 13px;
+}
+
+.order-done {
+    display: none;
+    margin-top: 20px;
+    padding: 20px;
+    border: 5px solid #c2410c;
+}
+
+@media (max-width: 1000px) {
+
+    .product-card {
+        width: calc(50% - 10px);
+    }
+}
+
+@media (max-width: 800px) {
+
+    .filters select {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+
+@media (max-width: 460px) {
+
+    .product-card {
+        width: 100%;
+    }
+}

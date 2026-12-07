@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lookbook | Sprikitik Clothing Co.</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/lookbook.css">
+    <script src="js/script.js"></script>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header id="siteHeader">
+        <a href="index.html" class="logo">Sprikitik Clothing Co.</a>
+        <button type="button" class="menu-button" onclick="toggleMenu()">Menu</button>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="lookbook.html">Lookbook</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="sizeguide.html">Size Guide and FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-title">
+            <h1>Lookbook</h1>
+            <p>Our clothes on the streets of Manila and on you. Click a photo to see it bigger. These are placeholder photos for now.</p>
+        </div>
+
+        <!-- Big photo -->
+        <div class="viewer">
+            <img src="images/lookbook/look-1.png" alt="Selected lookbook photo" id="bigPhoto">
+            <p id="bigCaption">Quiapo overpass</p>
+        </div>
+
+        <h2>Around Manila</h2>
+        <div class="gallery">
+            <img src="images/lookbook/look-1.png" alt="Placeholder photo: Quiapo overpass" onclick="showPhoto('images/lookbook/look-1.png', 'Quiapo overpass')">
+            <img src="images/lookbook/look-2.png" alt="Placeholder photo: Divisoria Sunday" onclick="showPhoto('images/lookbook/look-2.png', 'Divisoria Sunday')">
+            <img src="images/lookbook/look-3.png" alt="Placeholder photo: Jeepney terminal" onclick="showPhoto('images/lookbook/look-3.png', 'Jeepney terminal')">
+            <img src="images/lookbook/look-4.png" alt="Placeholder photo: Escolta rooftop" onclick="showPhoto('images/lookbook/look-4.png', 'Escolta rooftop')">
+        </div>
+
+        <h2>Customer photos</h2>
+        <div class="gallery">
+            <img src="images/lookbook/look-5.png" alt="Placeholder photo: Kuya Ben, Marikina" onclick="showPhoto('images/lookbook/look-5.png', 'Kuya Ben, Marikina')">
+            <img src="images/lookbook/look-6.png" alt="Placeholder photo: Ate Jhen, Cavite" onclick="showPhoto('images/lookbook/look-6.png', 'Ate Jhen, Cavite')">
+            <img src="images/lookbook/look-7.png" alt="Placeholder photo: Team Tambay, QC" onclick="showPhoto('images/lookbook/look-7.png', 'Team Tambay, QC')">
+            <img src="images/lookbook/look-8.png" alt="Placeholder photo: Balikbayan fit check" onclick="showPhoto('images/lookbook/look-8.png', 'Balikbayan fit check')">
+        </div>
+        <p>Want to be in the next lookbook? Tag @sprikitik on Instagram.</p>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>Sprikitik Clothing Co. | Manila, Philippines</p>
+        <p>Email: hello@sprikitik.com | Instagram: @sprikitik</p>
+        <p>
+            <a href="https://www.instagram.com/sprikitik">Instagram</a>
+            <a href="https://www.facebook.com/sprikitik">Facebook</a>
+            <a href="https://m.me/sprikitik">Messenger</a>
+        </p>
+        <p class="credit">&copy; 2026 Sprikitik Clothing Co. Website by Joaqui Rian Sajulga</p>
+    </footer>
+
+    <a href="shop.html" class="sticky-shop">Shop Now</a>
+</body>
+</html>
