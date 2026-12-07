@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Sprikitik Clothing Co.</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/shop.css">
+    <script src="js/script.js"></script>
+    <script src="js/shop.js"></script>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header id="siteHeader">
+        <a href="index.html" class="logo">Sprikitik Clothing Co.</a>
+        <button type="button" class="menu-button" onclick="toggleMenu()">Menu</button>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="lookbook.html">Lookbook</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="sizeguide.html">Size Guide and FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-title">
+            <h1>Shop</h1>
+            <p>Small-batch drops made by local printers and tailors. Pick a category or size, add to your cart, then check out at the bottom of this page. <a href="#cart" style="color:#f4efe6">Go to cart</a></p>
+        </div>
+
+        <!-- Filters -->
+        <div class="filters">
+            <label for="categoryFilter">Category</label>
+            <select id="categoryFilter" onchange="filterProducts()">
+                <option value="all">All</option>
+                <option value="tee">Tees</option>
+                <option value="hoodie">Hoodies</option>
+                <option value="cap">Caps</option>
+                <option value="tote">Tote Bags</option>
+            </select>
+            <label for="sizeFilter">Size</label>
+            <select id="sizeFilter" onchange="filterProducts()">
+                <option value="all">All sizes</option>
+                <option value="clothes">XS to XL (tees and hoodies)</option>
+                <option value="onesize">One size (caps and totes)</option>
+            </select>
+        </div>
+
+        <p id="resultCount">Showing 12 of 12 products</p>
+        <p class="added" id="addedMessage"></p>
+
+        <!-- Products -->
+        <div class="products">
+            <article class="product-card clothes" id="tee-1">
+                <img src="images/products/jeepney-sign-tee.svg" alt="Jeepney Sign Tee">
+                <h3>Jeepney Sign Tee</h3>
+                <p class="category">Tees</p>
+                <p class="price">&#8369;650</p>
+                <select id="size-tee-1">
+                    <option>XS</option>
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                </select>
+                <input type="button" class="btn" value="Add to Cart" onclick="addToCart('Jeepney Sign Tee', 650, 'size-tee-1')">
+            </article>
+            <article class="product-card clothes" id="tee-2">
+                <img src="images/products/kalsada-tee.svg" alt="Kalsada Tee">
+                <h3>Kalsada Tee</h3>
+                <p class="category">Tees</p>
+                <p class="price">&#8369;600</p>
+                <select id="size-tee-2">
+                    <option>XS</option>
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                </select>
+                <input type="button" class="btn" value="Add to Cart" onclick="addToCart('Kalsada Tee', 600, 'size-tee-2')">
+            </article>
+            <article class="product-card clothes" id="tee-3">
+                <img src="images/products/tambay-tee.svg" alt="Tambay Tee">
+                <h3>Tambay Tee</h3>
+                <p class="category">Tees</p>
+                <p class="price">&#8369;650</p>
+                <select id="size-tee-3">
+                    <option>XS</option>
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                </select>
+                <input type="button" class="btn" value="Add to Cart" onclick="addToCart('Tambay Tee', 650, 'size-tee-3')">
+            </article>
+            <article class="product-card clothes" id="tee-4">
+                <img src="images/products/sari-sari-tee.svg" alt="Sari-Sari Tee">
+                <h3>Sari-Sari Tee</h3>
+                <p class="category">Tees</p>
+                <p class="price">&#8369;700</p>
+                <select id="size-tee-4">
+                    <option>XS</option>
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                </select>
+                <input type="button" class="btn" value="Add to Cart" onclick="addToCart('Sari-Sari Tee', 700, 'size-tee-4')">
+            </article>
+            <article class="product-card clothes" id="hoodie-1">
+                <img src="images/products/barangay-hoodie.svg" alt="Barangay Hoodie">
+                <h3>Barangay Hoodie</h3>
+                <p class="category">Hoodies</p>
+                <p class="price">&#8369;1450</p>
+                <select id="size-hoodie-1">
+                    <option>XS</option>
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                </select>
+                <input type="button" class="btn" value="Add to Cart" onclick="addToCart('Barangay Hoodie', 1450, 'size-hoodie-1')">
+            </article>
+            <article class="product-card clothes" id="hoodie-2">
+                <img src="images/products/night-market-hoodie.svg" alt="Night Market Hoodie">
+                <h3>Night Market Hoodie</h3>
+                <p class="category">Hoodies</p>
+                <p class="price">&#8369;1550</p>
+                <select id="size-hoodie-2">
+                    <option>XS</option>
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                </select>
+                <input type="button" class="btn" value="Add to Cart" onclick="addToCart('Night Market Hoodie', 1550, 'size-hoodie-2')">
+            </article>
+            <article class="product-card clothes" id="hoodie-3">
+                <img src="images/products/terminal-hoodie.svg" alt="Terminal Hoodie">
+                <h3>Terminal Hoodie</h3>
+                <p class="category">Hoodies</p>
+                <p class="price">&#8369;1400</p>
+                <select id="size-hoodie-3">
+                    <option>XS</option>
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                </select>
+                <input type="button" class="btn" value="Add to Cart" onclick="addToCart('Terminal Hoodie', 1400, 'size-hoodie-3')">
+            </article>
+            <article class="product-card onesize" id="cap-1">
+                <img src="images/products/kanto-cap.svg" alt="Kanto Cap">
+                <h3>Kanto Cap</h3>
+                <p class="category">Caps</p>
+                <p class="price">&#8369;450</p>
+                <select id="size-cap-1">
+                    <option>One size</option>
+                </select>
+                <input type="button" class="btn" value="Add to Cart" onclick="addToCart('Kanto Cap', 450, 'size-cap-1')">
+            </article>
+            <article class="product-card onesize" id="cap-2">
+                <img src="images/products/biyahe-cap.svg" alt="Biyahe Cap">
+                <h3>Biyahe Cap</h3>
+                <p class="category">Caps</p>
+                <p class="price">&#8369;480</p>
+                <select id="size-cap-2">
+                    <option>One size</option>
+                </select>
+                <input type="button" class="btn" value="Add to Cart" onclick="addToCart('Biyahe Cap', 480, 'size-cap-2')">
+            </article>
+            <article class="product-card onesize" id="cap-3">
+                <img src="images/products/plaka-cap.svg" alt="Plaka Cap">
+                <h3>Plaka Cap</h3>
+                <p class="category">Caps</p>
+                <p class="price">&#8369;450</p>
+                <select id="size-cap-3">
+                    <option>One size</option>
+                </select>
+                <input type="button" class="btn" value="Add to Cart" onclick="addToCart('Plaka Cap', 450, 'size-cap-3')">
+            </article>
+            <article class="product-card onesize" id="tote-1">
+                <img src="images/products/palengke-tote.svg" alt="Palengke Tote">
+                <h3>Palengke Tote</h3>
+                <p class="category">Tote Bags</p>
+                <p class="price">&#8369;380</p>
+                <select id="size-tote-1">
+                    <option>One size</option>
+                </select>
+                <input type="button" class="btn" value="Add to Cart" onclick="addToCart('Palengke Tote', 380, 'size-tote-1')">
+            </article>
+            <article class="product-card onesize" id="tote-2">
+                <img src="images/products/pasalubong-tote.svg" alt="Pasalubong Tote">
+                <h3>Pasalubong Tote</h3>
+                <p class="category">Tote Bags</p>
+                <p class="price">&#8369;420</p>
+                <select id="size-tote-2">
+                    <option>One size</option>
+                </select>
+                <input type="button" class="btn" value="Add to Cart" onclick="addToCart('Pasalubong Tote', 420, 'size-tote-2')">
+            </article>
+        </div>
+        <p id="noResults" style="display:none">No products match your filters.</p>
+
+        <!-- Cart and Checkout -->
+        <div class="cart-section" id="cart">
+            <h2>Your Cart (<span id="cartCount">0</span>)</h2>
+            <table>
+                <thead>
+                    <tr><th>Item</th><th>Price</th></tr>
+                </thead>
+                <tbody id="cartList">
+                    <tr><td colspan="2">Your cart is empty.</td></tr>
+                </tbody>
+            </table>
+
+            <div class="totals">
+                <p>Subtotal: <span id="subtotal">&#8369;0</span></p>
+                <p>Shipping: <span id="shipping">&#8369;0</span> (free for orders of &#8369;2000 and up)</p>
+                <p class="grand">Total: <span id="total">&#8369;0</span></p>
+            </div>
+            <br>
+            <input type="button" class="btn" value="Remove Last Item" onclick="removeLast()">
+            <input type="button" class="btn" value="Clear Cart" onclick="clearCart()">
+
+            <div class="checkout">
+                <h3>Checkout</h3>
+                <form name="orderForm" onsubmit="return checkOrder()">
+                    <label for="fullName">Full name</label>
+                    <input type="text" id="fullName" name="fullName">
+                    <span class="error" id="nameError">Please type in your full name!</span>
+
+                    <label for="mobile">Mobile number</label>
+                    <input type="text" id="mobile" name="mobile" placeholder="09171234567">
+                    <span class="error" id="mobileError">Type an 11 digit number that starts with 09.</span>
+
+                    <label for="email">Email</label>
+                    <input type="text" id="email" name="email">
+                    <span class="error" id="emailError">Please type in a correct email address.</span>
+
+                    <label for="address">Address (house number, street, barangay)</label>
+                    <input type="text" id="address" name="address">
+                    <span class="error" id="addressError">Please type in your address.</span>
+
+                    <label for="city">City</label>
+                    <input type="text" id="city" name="city">
+                    <span class="error" id="cityError">Please type in your city.</span>
+
+                    <label>Payment method</label>
+                    <label class="pay-option"><input type="radio" name="payment" value="GCash" onclick="showPayment('GCash')">GCash</label>
+                    <label class="pay-option"><input type="radio" name="payment" value="Maya" onclick="showPayment('Maya')">Maya</label>
+                    <label class="pay-option"><input type="radio" name="payment" value="Cash on delivery" onclick="showPayment('Cash on delivery')">Cash on delivery</label>
+                    <span class="error" id="paymentError">Please choose a payment method.</span>
+                    <p class="pay-info" id="payInfo" style="display:none"></p>
+
+                    <br>
+                    <input type="submit" class="btn" value="Place Order">
+                </form>
+                <div class="order-done" id="orderDone"></div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>Sprikitik Clothing Co. | Manila, Philippines</p>
+        <p>Email: hello@sprikitik.com | Instagram: @sprikitik</p>
+        <p>
+            <a href="https://www.instagram.com/sprikitik">Instagram</a>
+            <a href="https://www.facebook.com/sprikitik">Facebook</a>
+            <a href="https://m.me/sprikitik">Messenger</a>
+        </p>
+        <p class="credit">&copy; 2026 Sprikitik Clothing Co. Website by Joaqui Rian Sajulga</p>
+    </footer>
+</body>
+</html>
