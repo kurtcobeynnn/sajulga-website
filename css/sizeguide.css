@@ -1,5 +1,9 @@
 /* Size Guide and FAQ page styles */
 
+.size-finder-title {
+    margin-top: 25px;
+}
+
 .table-box {
     overflow-x: auto;
     margin-bottom: 15px;

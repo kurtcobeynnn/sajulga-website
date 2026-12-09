@@ -1,5 +1,9 @@
 /* Shop page styles */
 
+.cart-link {
+    color: #f4efe6;
+}
+
 .filters {
     background-color: #ffffff;
     border: 3px solid #1f1f1f;
@@ -58,6 +62,11 @@
     margin: 12px 0;
     font-weight: bold;
     color: #c2410c;
+}
+
+#noResults,
+.pay-info {
+    display: none;
 }
 
 /* Cart and checkout */

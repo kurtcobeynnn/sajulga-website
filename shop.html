@@ -30,7 +30,7 @@
     <main>
         <div class="page-title">
             <h1>Shop</h1>
-            <p>Small-batch drops made by local printers and tailors. Pick a category or size, add to your cart, then check out at the bottom of this page. <a href="#cart" style="color:#f4efe6">Go to cart</a></p>
+            <p>Small-batch drops made by local printers and tailors. Pick a category or size, add to your cart, then check out at the bottom of this page. <a class="cart-link" href="#cart">Go to cart</a></p>
         </div>
 
         <!-- Filters -->
@@ -205,7 +205,7 @@
                 <input type="button" class="btn" value="Add to Cart" onclick="addToCart('Pasalubong Tote', 420, 'size-tote-2')">
             </article>
         </div>
-        <p id="noResults" style="display:none">No products match your filters.</p>
+        <p id="noResults">No products match your filters.</p>
 
         <!-- Cart and Checkout -->
         <div class="cart-section" id="cart">
@@ -256,7 +256,7 @@
                     <label class="pay-option"><input type="radio" name="payment" value="Maya" onclick="showPayment('Maya')">Maya</label>
                     <label class="pay-option"><input type="radio" name="payment" value="Cash on delivery" onclick="showPayment('Cash on delivery')">Cash on delivery</label>
                     <span class="error" id="paymentError">Please choose a payment method.</span>
-                    <p class="pay-info" id="payInfo" style="display:none"></p>
+                    <p class="pay-info" id="payInfo"></p>
 
                     <br>
                     <input type="submit" class="btn" value="Place Order">
