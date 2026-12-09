@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js"></script>
 </head>
-<body>
+<body onload="startCountdown()">
 
     <!-- Header Section -->
     <header id="siteHeader">
@@ -35,6 +35,46 @@
             <a href="shop.html" class="btn">Shop Now</a>
         </div>
 
+        <!-- Countdown Section -->
+        <div class="countdown-box">
+            <h2>Next drop countdown</h2>
+            <p>Drop 03: Terminal Season - December 20, 2026, 8:00 PM</p>
+            <div class="countdown" id="countdown">
+                <div><span id="days">0</span>Days</div>
+                <div><span id="hours">00</span>Hours</div>
+                <div><span id="mins">00</span>Minutes</div>
+                <div><span id="secs">00</span>Seconds</div>
+            </div>
+        </div>
+
+        <!-- Featured Products Section -->
+        <div class="featured">
+            <h2>Featured picks</h2>
+            <div class="featured-list">
+            <div class="featured-item">
+                <img src="images/products/jeepney-sign-tee.svg" alt="Jeepney Sign Tee">
+                <h3>Jeepney Sign Tee</h3>
+                <p>&#8369;650</p>
+            </div>
+            <div class="featured-item">
+                <img src="images/products/tambay-tee.svg" alt="Tambay Tee">
+                <h3>Tambay Tee</h3>
+                <p>&#8369;650</p>
+            </div>
+            <div class="featured-item">
+                <img src="images/products/barangay-hoodie.svg" alt="Barangay Hoodie">
+                <h3>Barangay Hoodie</h3>
+                <p>&#8369;1450</p>
+            </div>
+            <div class="featured-item">
+                <img src="images/products/kanto-cap.svg" alt="Kanto Cap">
+                <h3>Kanto Cap</h3>
+                <p>&#8369;450</p>
+            </div>
+            </div>
+            <a href="shop.html" class="btn">See all products</a>
+        </div>
+
         <!-- About Section -->
         <div class="about">
             <h2>About Sprikitik</h2>
@@ -52,7 +92,7 @@
             </div>
             <div>
                 <h3><a href="lookbook.html">Lookbook</a></h3>
-                <p> See how our clothes look when worn around Manila, plus photos from our customers.</p>
+                <p>See how our clothes look when worn around Manila, plus photos from our customers.</p>
             </div>
             <div>
                 <h3><a href="sizeguide.html">Size Guide</a></h3>
@@ -60,10 +100,23 @@
             </div>
         </div>
 
+        <!-- Newsletter Section -->
+        <div class="newsletter">
+            <h2>Don't miss a drop</h2>
+            <p>Get an email before every new drop.</p>
+            <form name="newsForm" onsubmit="return checkNewsletter()">
+                <input type="text" name="newsEmail" placeholder="Type your email here">
+                <input type="submit" class="btn" value="Sign Me Up">
+                <br>
+                <span class="error" id="newsError">Please type in a correct email address.</span>
+            </form>
+            <p class="message" id="newsMessage"></p>
+        </div>
+
     </main>
 
     <!-- Footer Section -->
-      <footer>
+    <footer>
         <p>Sprikitik Clothing Co. | 6769 Metro Manila, Philippines</p>
         <p>Email: hello@sprikitik.com | Instagram: @sprikitik</p>
         <p>
@@ -74,6 +127,5 @@
         <p class="credit">&copy; 2026 Sprikitik Clothing Co. Website by Joaqui Rian Sajulga</p>
     </footer>
     <a href="shop.html" class="sticky-shop">Shop Now</a>
-
 </body>
 </html>
