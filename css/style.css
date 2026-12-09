@@ -292,6 +292,84 @@ textarea {
     color: #1f1f1f;
 }
 
+.hero {
+    margin-bottom: 20px;
+}
+
+.countdown-box {
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #1f1f1f;
+    color: #f4efe6;
+    text-align: center;
+}
+
+.countdown-box h2 {
+    font-size: 36px;
+}
+
+.countdown-box > p {
+    margin-bottom: 14px;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.countdown div {
+    width: 95px;
+    padding: 8px 4px;
+    border: 3px solid #f4efe6;
+    background-color: #c2410c;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.countdown span {
+    display: block;
+    font-size: 48px;
+    line-height: 1;
+}
+
+.featured {
+    margin-bottom: 30px;
+}
+
+.featured-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 15px;
+}
+
+.featured-item {
+    width: calc(25% - 15px);
+    padding: 8px;
+    border: 3px solid #1f1f1f;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.featured-item img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    background-color: #f4efe6;
+}
+
+.featured-item h3 {
+    margin-top: 8px;
+    line-height: 1.1;
+}
+
+.featured-item p {
+    color: #c2410c;
+    font-weight: bold;
+}
 
 /* About */
 
@@ -358,5 +436,26 @@ textarea {
     .newsletter input[type="text"] {
         width: 100%;
         margin-bottom: 10px;
+    }
+}
+
+@media (max-width: 460px) {
+
+    .countdown-box {
+        padding: 16px 10px;
+    }
+
+    .countdown {
+        gap: 6px;
+    }
+
+    .countdown div {
+        width: 50px;
+        padding: 6px 2px;
+        font-size: 12px;
+    }
+
+    .countdown span {
+        font-size: 32px;
     }
 }
