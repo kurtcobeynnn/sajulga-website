@@ -123,29 +123,29 @@ function checkOrder() {
         }
     }
 
-    if (document.orderForm.fullName.value == "") {
+    if (document.orderForm.fullName.value.trim() == "") {
         document.getElementById("nameError").style.display = "inline";
         valid = false;
     }
 
-    var mobile = document.orderForm.mobile.value;
-    if (mobile.length != 11 || mobile.substring(0, 2) != "09") {
+    var mobile = document.orderForm.mobile.value.trim();
+    if (!/^09\d{9}$/.test(mobile)) {
         document.getElementById("mobileError").style.display = "inline";
         valid = false;
     }
 
-    var email = document.orderForm.email.value;
-    if (email == "" || email.indexOf("@") == -1) {
+    var email = document.orderForm.email.value.trim();
+    if (!isValidEmail(email)) {
         document.getElementById("emailError").style.display = "inline";
         valid = false;
     }
 
-    if (document.orderForm.address.value == "") {
+    if (document.orderForm.address.value.trim() == "") {
         document.getElementById("addressError").style.display = "inline";
         valid = false;
     }
 
-    if (document.orderForm.city.value == "") {
+    if (document.orderForm.city.value.trim() == "") {
         document.getElementById("cityError").style.display = "inline";
         valid = false;
     }
@@ -167,11 +167,26 @@ function checkOrder() {
         var orderNumber = "SPK-" + (Math.floor(Math.random() * 9000) + 1000);
         var total = document.getElementById("total").innerHTML;
 
-        document.getElementById("orderDone").style.display = "block";
-        document.getElementById("orderDone").innerHTML = "<h3>Order placed!</h3>" +
-            "<p>Thank you, " + document.orderForm.fullName.value + ". Your order number is " + orderNumber + ".</p>" +
-            "<p>Payment: " + payment + " | Total: " + total + "</p>" +
-            "<p>This is a school project, so no real order was made.</p>";
+        var orderDone = document.getElementById("orderDone");
+        orderDone.style.display = "block";
+        orderDone.textContent = "";
+
+        var heading = document.createElement("h3");
+        heading.textContent = "Order placed!";
+        orderDone.appendChild(heading);
+
+        var thankYou = document.createElement("p");
+        thankYou.textContent = "Thank you, " + document.orderForm.fullName.value.trim() +
+            ". Your order number is " + orderNumber + ".";
+        orderDone.appendChild(thankYou);
+
+        var paymentSummary = document.createElement("p");
+        paymentSummary.textContent = "Payment: " + payment + " | Total: " + total;
+        orderDone.appendChild(paymentSummary);
+
+        var demoNote = document.createElement("p");
+        demoNote.textContent = "This is a school project, so no real order was made.";
+        orderDone.appendChild(demoNote);
         alert("Thank you! Your order " + orderNumber + " was placed.");
 
         cartNames = new Array();

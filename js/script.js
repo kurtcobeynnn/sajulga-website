@@ -45,13 +45,17 @@ function startCountdown() {
     timer = setInterval('countdown()', 1000);
 }
 
+function isValidEmail(email) {
+    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+}
+
 // ---------- Home page: newsletter ----------
 function checkNewsletter() {
-    var email = document.newsForm.newsEmail.value;
+    var email = document.newsForm.newsEmail.value.trim();
 
     document.getElementById("newsError").style.display = "none";
 
-    if (email == "" || email.indexOf("@") == -1 || email.indexOf(".") == -1) {
+    if (!isValidEmail(email)) {
         document.getElementById("newsError").style.display = "inline";
         document.getElementById("newsMessage").innerHTML = "";
         return false;
@@ -110,24 +114,25 @@ function checkContact() {
     document.getElementById("emailError").style.display = "none";
     document.getElementById("messageError").style.display = "none";
 
-    if (document.contactForm.fullName.value == "") {
+    var name = document.contactForm.fullName.value.trim();
+    if (name == "") {
         document.getElementById("nameError").style.display = "inline";
         valid = false;
     }
 
-    var email = document.contactForm.email.value;
-    if (email == "" || email.indexOf("@") == -1) {
+    var email = document.contactForm.email.value.trim();
+    if (!isValidEmail(email)) {
         document.getElementById("emailError").style.display = "inline";
         valid = false;
     }
 
-    if (document.contactForm.message.value.length < 10) {
+    if (document.contactForm.message.value.trim().length < 10) {
         document.getElementById("messageError").style.display = "inline";
         valid = false;
     }
 
     if (valid == true) {
-        alert("Thank you, " + document.contactForm.fullName.value + "! Your message was sent.");
+        alert("Thank you, " + name + "! Your message was sent.");
         document.contactForm.reset();
     }
     return false;
